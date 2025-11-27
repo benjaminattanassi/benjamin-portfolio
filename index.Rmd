@@ -20,3 +20,13 @@ My work focuses on **financial planning, data analytics, and strategic decision-
 ### Explore My Work
 You can learn more about my background on the [About](about.html) page  
 and see my analytical projects on the [Projects](projects.html) page.
+
+## Website Information
+
+## Website Information
+
+**Live Website URL:**https://benjaminattanassi.github.io/benjamin-portfolio
+ 
+**GitHub Repository URL:** https://github.com/benjaminattanassi/benjamin-portfolio  
+**Project Type:** Individual Portfolio
+
