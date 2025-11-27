@@ -1,0 +1,14 @@
+name: "benjamin-portfolio"
+output_dir: "docs"
+navbar:
+  title: "Benjamin Attanassi"
+  left:
+    - text: "Home"
+      href: index.html
+    - text: "About"
+      href: about.html
+    - text: "Projects"
+      href: projects.html
+output:
+  html_document:
+    theme: cosmo

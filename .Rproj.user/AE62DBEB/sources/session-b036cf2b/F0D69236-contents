@@ -1,0 +1,24 @@
+---
+title: "Projects"
+output: html_document
+---
+
+## Data Business Intelligence Report
+
+This project analyzed real-world business data using R and open data from the City of Chicago.  
+It explored how structured data can guide business decisions by identifying quality, completeness, and trends using tidyverse, janitor, and lubridate.
+
+Key Skills: Data cleaning, visualization, R Markdown, and business analysis.  
+Outcome: Demonstrated ability to transform raw data into actionable business insights.
+
+[View full analysis report](Test-4.html)
+
+---
+
+## Financial Decision Analytics (Sample)
+
+An applied financial model built to evaluate profitability under variable cost conditions.  
+It demonstrates how data modeling supports management decisions on pricing, cost structure, and sales targets.
+
+Key Skills: Quantitative analysis, financial modeling, scenario planning.  
+Outcome: Reinforces financial acumen through data interpretation.
